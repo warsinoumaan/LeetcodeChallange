@@ -173,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/warsinoumaan/LeetcodeChallange/tree/master/0032-longest-valid-parentheses) |
 | [0071-simplify-path](https://github.com/warsinoumaan/LeetcodeChallange/tree/master/0071-simplify-path) |
 | [0143-reorder-list](https://github.com/warsinoumaan/LeetcodeChallange/tree/master/0143-reorder-list) |
+| [0225-implement-stack-using-queues](https://github.com/warsinoumaan/LeetcodeChallange/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/warsinoumaan/LeetcodeChallange/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/warsinoumaan/LeetcodeChallange/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/warsinoumaan/LeetcodeChallange/tree/master/0394-decode-string) |
@@ -185,11 +186,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0225-implement-stack-using-queues](https://github.com/warsinoumaan/LeetcodeChallange/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/warsinoumaan/LeetcodeChallange/tree/master/0232-implement-queue-using-stacks) |
 | [0901-online-stock-span](https://github.com/warsinoumaan/LeetcodeChallange/tree/master/0901-online-stock-span) |
 ## Queue
 |  |
 | ------- |
+| [0225-implement-stack-using-queues](https://github.com/warsinoumaan/LeetcodeChallange/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/warsinoumaan/LeetcodeChallange/tree/master/0232-implement-queue-using-stacks) |
 ## Bracket Sequences
 |  |
