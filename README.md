@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/warsinoumaan/LeetcodeChallange/tree/master/0013-roman-to-integer) |
+| [0070-climbing-stairs](https://github.com/warsinoumaan/LeetcodeChallange/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/warsinoumaan/LeetcodeChallange/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/warsinoumaan/LeetcodeChallange/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/warsinoumaan/LeetcodeChallange/tree/master/0268-missing-number) |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/warsinoumaan/LeetcodeChallange/tree/master/0032-longest-valid-parentheses) |
 | [0053-maximum-subarray](https://github.com/warsinoumaan/LeetcodeChallange/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/warsinoumaan/LeetcodeChallange/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/warsinoumaan/LeetcodeChallange/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/warsinoumaan/LeetcodeChallange/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/warsinoumaan/LeetcodeChallange/tree/master/0152-maximum-product-subarray) |
@@ -211,4 +213,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/warsinoumaan/LeetcodeChallange/tree/master/0901-online-stock-span) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/warsinoumaan/LeetcodeChallange/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
